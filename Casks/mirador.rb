@@ -1,11 +1,11 @@
 cask "mirador" do
-  version "0.20.0"
-  sha256 arm:          "a4f91e7147e87866a6a9319833c9f957ada76cf2377a81b9e421b55b9cd55e22",
-         arm64_linux:  "083811e73e5743e08d093fe82233d5c398e0b7098b3a0258d7d33e7c82c41535",
-         x86_64_linux: "95ebc003b9552497c24b71ed3cb3ac1d3daf1131d0b2e084f30b76e35e78fc25"
+  version "0.21.0"
+  sha256 arm:          "f256db4224fbfb9df01df4d13367150c8be9d7d9fae866ab0622fc43bcdd1992",
+         arm64_linux:  "43fb01930da304434b32f465e0059fb1bb05a489b015af51a590b402c5f40d5b",
+         x86_64_linux: "6ac032833cfe9d38a978f8f4563261a0248c3f83253820a65f8a29a3e1415627"
 
   on_macos do
-    url "https://github.com/sodre90/mirador/releases/download/v#{version}/Mirador-macos-arm64.zip"
+    url "https://github.com/getmirador/mirador/releases/download/v#{version}/Mirador-macos-arm64.zip"
 
     depends_on arch: :arm64
 
@@ -26,7 +26,7 @@ cask "mirador" do
   on_linux do
     arch arm: "arm64", intel: "x64"
 
-    url "https://github.com/sodre90/mirador/releases/download/v#{version}/Mirador-linux-#{arch}-Setup.tar.gz"
+    url "https://github.com/getmirador/mirador/releases/download/v#{version}/Mirador-linux-#{arch}-Setup.tar.gz"
 
     installer script: {
       executable: "installer",
