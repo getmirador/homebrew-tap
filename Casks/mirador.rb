@@ -1,8 +1,8 @@
 cask "mirador" do
-  version "0.21.0"
-  sha256 arm:          "f256db4224fbfb9df01df4d13367150c8be9d7d9fae866ab0622fc43bcdd1992",
-         arm64_linux:  "43fb01930da304434b32f465e0059fb1bb05a489b015af51a590b402c5f40d5b",
-         x86_64_linux: "6ac032833cfe9d38a978f8f4563261a0248c3f83253820a65f8a29a3e1415627"
+  version "0.21.1"
+  sha256 arm:          "5ea62a1ebe0ee40bf0b3de02c489a08bb1c7252d8b5e940093a4eae013fe7168",
+         arm64_linux:  "4dc709d3228be1d9a3bc0e195f87e2ff92351ed61954fa989ad2ab71a69de55d",
+         x86_64_linux: "f4b2edb9b96c0276027b93986b3997824657d22bf3157fc8b312b19c1662fd5a"
 
   on_macos do
     url "https://github.com/getmirador/mirador/releases/download/v#{version}/Mirador-macos-arm64.zip"
